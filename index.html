@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azot Döngüsü Projesi</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ background:linear-gradient(135deg,#74ebd5,#ACB6E5);
+ font-family:Arial;
+ text-align:center;
+ color:white;
+ padding:20px;
+}
+
+.card{
+ width:100%;
+ max-width:500px;
+ background:rgba(0,0,0,0.35);
+ padding:40px 25px;
+ border-radius:25px;
+ backdrop-filter:blur(10px);
+}
+
+h1{font-size:clamp(26px,5vw,40px)}
+p{font-size:clamp(16px,3vw,18px)}
+
+button{
+ width:100%;
+ padding:18px;
+ font-size:18px;
+ border:none;
+ border-radius:12px;
+ background:#2ecc71;
+ color:white;
+ cursor:pointer;
+ margin-top:25px;
+}
+
+button:hover{background:#27ae60}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>🌍 AZOT DÖNGÜSÜ</h1>
+<p>Etkileşimli 3D eğitim projesi</p>
+
+<button onclick="git()">Projeyi Başlat 🚀</button>
+</div>
+
+<script>
+function git(){
+ window.location.href="model.html";
+}
+</script>
+
+</body>
+</html>
